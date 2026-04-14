@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collaboration Requests — UTD Projects</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="main.html" class="nav-logo">UTD <span>Projects</span></a>
+    <ul class="nav-links">
+      <li><a href="main.html">Explore</a></li>
+      <li><a href="create_project.html">+ New Project</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="login.html" class="btn-nav">Sign Out</a></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+
+    <div class="page-header">
+      <h1 class="page-title">Collaboration Requests</h1>
+      <p class="page-sub">Review incoming requests for your projects.</p>
+    </div>
+
+    <div class="filter-bar">
+      <select>
+        <option value="">All Statuses</option>
+        <option>Pending</option>
+        <option>Accepted</option>
+        <option>Rejected</option>
+      </select>
+      <select>
+        <option value="">All Projects</option>
+      </select>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Applicant</th>
+            <th>Project</th>
+            <th>Message</th>
+            <th>Sent</th>
+            <th>Status</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="note">Results will be populated from a database query.</p>
+
+  </div>
+
+</body>
+</html>

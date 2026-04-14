@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile — UTD Projects</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="main.html" class="nav-logo">UTD <span>Projects</span></a>
+    <ul class="nav-links">
+      <li><a href="main.html">Explore</a></li>
+      <li><a href="create_project.html">+ New Project</a></li>
+      <li><a href="profile.html" class="active">Profile</a></li>
+      <li><a href="login.html" class="btn-nav">Sign Out</a></li>
+    </ul>
+  </nav>
+
+  <div class="page" style="max-width:680px;">
+
+    <div class="page-header">
+      <h1 class="page-title">My Profile</h1>
+    </div>
+
+    <div class="card" style="margin-bottom:1.25rem;">
+      <h2 style="font-size:1rem;font-weight:700;color:var(--green);margin-bottom:1rem;">Account Info</h2>
+      <form>
+        <div class="two-col">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="First name">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Last name">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>UTD Email</label>
+          <input type="email" placeholder="netid@utdallas.edu" disabled>
+        </div>
+
+        <div class="form-group">
+          <label>Role</label>
+          <input type="text" placeholder="Student / Project Leader" disabled>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Save Changes</button>
+      </form>
+    </div>
+
+    <div class="card" style="margin-bottom:1.25rem;">
+      <h2 style="font-size:1rem;font-weight:700;color:var(--green);margin-bottom:1rem;">My Skills</h2>
+      <div style="display:flex;gap:0.5rem;margin-bottom:0.75rem;">
+        <input type="text" placeholder="Add a skill..." style="max-width:240px;">
+        <button class="btn btn-primary btn-sm">Add</button>
+      </div>
+      <p class="note">Results will be populated from a database query.</p>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1rem;font-weight:700;color:var(--green);margin-bottom:1rem;">My Projects</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Project</th>
+              <th>Role</th>
+              <th>Status</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="note">Results will be populated from a database query.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>

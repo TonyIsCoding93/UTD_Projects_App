@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Project — UTD Projects</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="main.html" class="nav-logo">UTD <span>Projects</span></a>
+    <ul class="nav-links">
+      <li><a href="main.html">Explore</a></li>
+      <li><a href="create_project.html" class="active">+ New Project</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="login.html" class="btn-nav">Sign Out</a></li>
+    </ul>
+  </nav>
+
+  <div class="page" style="max-width:640px;">
+
+    <div class="page-header">
+      <h1 class="page-title">Create a Project</h1>
+      <p class="page-sub">Fill out the form below to post your project.</p>
+    </div>
+
+    <div class="card">
+      <form>
+        <div class="form-group">
+          <label for="title">Project Title</label>
+          <input type="text" id="title" placeholder="Enter a project title">
+        </div>
+
+        <div class="form-group">
+          <label for="description">Description</label>
+          <textarea id="description" placeholder="Describe your project, goals, and what kind of help you need..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="skills">Required Skills</label>
+          <input type="text" id="skills" placeholder="e.g. Python, React, SQL">
+          <div class="hint">Separate skills with commas</div>
+        </div>
+
+        <div class="two-col">
+          <div class="form-group">
+            <label for="max">Max Members</label>
+            <input type="number" id="max" placeholder="e.g. 4" min="2" max="20">
+          </div>
+          <div class="form-group">
+            <label for="status">Status</label>
+            <select id="status">
+              <option value="open">Open</option>
+              <option value="closed">Closed</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:0.75rem;">
+          <button type="submit" class="btn btn-primary">Create Project</button>
+          <a href="main.html" class="btn btn-secondary">Cancel</a>
+        </div>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>

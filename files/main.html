@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore — UTD Projects</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="main.html" class="nav-logo">UTD <span>Projects</span></a>
+    <ul class="nav-links">
+      <li><a href="main.html" class="active">Explore</a></li>
+      <li><a href="create_project.html">+ New Project</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="login.html" class="btn-nav">Sign Out</a></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+
+    <div class="page-header">
+      <h1 class="page-title">Browse Projects</h1>
+      <p class="page-sub">Find a project to join or create your own.</p>
+      <div style="margin-top:1rem;">
+        <a href="create_project.html" class="btn btn-primary">+ Create Project</a>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <input type="text" placeholder="Search projects..." style="flex:1;max-width:340px;">
+      <select>
+        <option value="">All Statuses</option>
+        <option>Open</option>
+        <option>Full</option>
+        <option>Closed</option>
+      </select>
+      <select>
+        <option value="">All Skills</option>
+        <option>Python</option>
+        <option>JavaScript</option>
+        <option>React</option>
+        <option>SQL</option>
+        <option>Java</option>
+        <option>Machine Learning</option>
+      </select>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Project Title</th>
+            <th>Skills Required</th>
+            <th>Members</th>
+            <th>Status</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="note">Results will be populated from a database query.</p>
+
+  </div>
+
+</body>
+</html>
