@@ -18,6 +18,14 @@ if (!$project) {
     exit;
 }
 
+// Handle delete project
+if (isset($_GET['delete'])) {
+    $stmt = $pdo->prepare("DELETE FROM projects WHERE project_id = ? AND creator_id = ?");
+    $stmt->execute([$project_id, $_SESSION['user_id']]);
+    header("Location: main.php");
+    exit;
+}
+
 // Get members
 $stmt = $pdo->prepare("SELECT u.user_id, u.fname, u.lname, u.email, pm.role, pm.joined_at FROM project_members pm JOIN users u ON pm.user_id = u.user_id WHERE pm.project_id = ?");
 $stmt->execute([$project_id]);
@@ -166,7 +174,7 @@ if (isset($_GET['reject'])) {
       </div>
     </div>
 
-    <div class="card">
+    <div class="card" style="margin-bottom:1.25rem;">
       <h2 style="font-size:1rem;font-weight:700;color:var(--green);margin-bottom:1rem;">Incoming Requests</h2>
       <div class="table-wrap">
         <table>
@@ -196,6 +204,12 @@ if (isset($_GET['reject'])) {
           </tbody>
         </table>
       </div>
+    </div>
+
+    <div class="card" style="border:1px solid #fca5a5;">
+      <h2 style="font-size:1rem;font-weight:700;color:#dc2626;margin-bottom:0.5rem;">Delete Project</h2>
+      <p style="font-size:0.875rem;color:var(--gray-dark);margin-bottom:1rem;">This will permanently delete this project and all associated requests and members.</p>
+      <a href="manage_project.php?id=<?= $project_id ?>&delete=1" class="btn btn-danger" onclick="return confirm('Are you sure you want to delete this project? This cannot be undone.')">Delete Project</a>
     </div>
 
   </div>
