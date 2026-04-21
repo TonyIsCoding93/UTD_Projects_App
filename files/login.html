@@ -19,15 +19,15 @@
         <p>Use your UTD email to sign in</p>
       </div>
 
-      <form>
+      <form method="POST" action="login.php">
         <div class="form-group">
           <label for="email">UTD Email</label>
-          <input type="email" id="email" placeholder="netid@utdallas.edu">
+          <input type="email" id="email" name="email" placeholder="netid@utdallas.edu">
         </div>
 
         <div class="form-group">
           <label for="password">Password</label>
-          <input type="password" id="password" placeholder="Enter your password">
+          <input type="password" id="password" name="password" placeholder="Enter your password">
         </div>
 
         <button type="submit" class="btn btn-primary btn-full">Sign In</button>
